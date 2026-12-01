@@ -1,0 +1,16 @@
+{
+  "key": "SYNC-142",
+  "summary": "Customer records not appearing in Salesforce since Monday",
+  "description": "New customers created in the portal are no longer showing up in Salesforce. Last successful sync was Friday evening. Sales team is working from stale data.",
+  "reporter": "synthetic.user@example.com",
+  "created": "2026-11-24T09:15:00Z",
+  "priority": "High",
+  "status": "Open",
+  "comments": [
+    {
+      "author": "synthetic.dev@example.com",
+      "created": "2026-11-24T10:02:00Z",
+      "body": "We deployed a Jira automation update Monday morning. Could be related?"
+    }
+  ]
+}
